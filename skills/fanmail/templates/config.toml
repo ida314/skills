@@ -1,0 +1,23 @@
+# ~/.config/fanmail/config.toml: private, never part of the skill's repo
+
+name = "Your Name"
+links = ["https://example.com"]          # 1-2, under the name in the personal emails
+
+# The tool's own files: network, outreach, research, drafts
+data = "~/.local/share/fanmail"
+
+[evidence]
+files = ["~/resume.tex"]                 # the first one is the resume
+do_not_claim = []                        # "file#heading" sections to read before any claim
+rules = []                               # one sentence each
+
+[funded]                                 # used only when you ask for recently funded startups
+min_millions = 20                        # smallest round, in millions of dollars
+months = 6                               # announced within this many months
+headcount = "10-300"
+locations = ["New York City", "anywhere"]  # the search is split evenly between these
+
+[daily]
+dir = "~/notes/daily"
+format = "%Y-%m/%Y-%m-%d.md"             # strftime
+template = ""                            # optional file for new notes
